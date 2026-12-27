@@ -1,14 +1,14 @@
 {
   "jobs": [
     {
-      "id": "alio-web-20-2026년 12월 ",
-      "title": "2026년 12월 기간제근로자 모집공고(간호직, 보건직, 사무직, 약무직, 기능직)",
+      "id": "alio-web-17-(수정) 한국폴리텍",
+      "title": "(수정) 한국폴리텍대학 전남캠퍼스 업무직(조리원) 채용(10차) 공고",
       "institution": "공공기관",
       "institutionCategory": "중앙·국가 공공기관(경기·서울)",
       "region": "경기도",
       "subRegion": "경기도 내 근무지",
       "employmentType": "공무직(무기계약직)",
-      "jobField": "행정·사무",
+      "jobField": "환경·조리",
       "headcount": 1,
       "salaryInfo": "기관 보수규정 준수 (알리오 공시 참조)",
       "requirements": [
@@ -16,10 +16,10 @@
         "경기도 근무 가능자"
       ],
       "workConditions": "공공기관 공무직(무기계약직)",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-21",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-25",
       "source": "공공데이터포털(알리오)",
-      "detailUrl": "https://job.alio.go.kr/recruitview.do?idx=308110",
+      "detailUrl": "https://job.alio.go.kr/recruitview.do?idx=308386",
       "applyMethod": "기관별 채용 홈페이지 온라인 접수"
     }
   ],
@@ -28,5 +28,5 @@
     "잡알리오(공개웹)"
   ],
   "warnings": [],
-  "fetchedAt": "2026-12-21T00:36:07.265Z"
+  "fetchedAt": "2026-12-27T00:22:59.134Z"
 }
