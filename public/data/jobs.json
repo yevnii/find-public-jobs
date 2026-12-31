@@ -1,14 +1,14 @@
 {
   "jobs": [
     {
-      "id": "alio-web-17-(수정) 한국폴리텍",
-      "title": "(수정) 한국폴리텍대학 전남캠퍼스 업무직(조리원) 채용(10차) 공고",
+      "id": "alio-web-20-한국폴리텍대학 반도",
+      "title": "한국폴리텍대학 반도체융합캠퍼스 [대학운영직_냉난방원] 공개 채용(3차) 공고",
       "institution": "공공기관",
       "institutionCategory": "중앙·국가 공공기관(경기·서울)",
       "region": "경기도",
       "subRegion": "경기도 내 근무지",
       "employmentType": "공무직(무기계약직)",
-      "jobField": "환경·조리",
+      "jobField": "행정·사무",
       "headcount": 1,
       "salaryInfo": "기관 보수규정 준수 (알리오 공시 참조)",
       "requirements": [
@@ -16,10 +16,10 @@
         "경기도 근무 가능자"
       ],
       "workConditions": "공공기관 공무직(무기계약직)",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-25",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
       "source": "공공데이터포털(알리오)",
-      "detailUrl": "https://job.alio.go.kr/recruitview.do?idx=308386",
+      "detailUrl": "https://job.alio.go.kr/recruitview.do?idx=308482",
       "applyMethod": "기관별 채용 홈페이지 온라인 접수"
     }
   ],
@@ -28,5 +28,5 @@
     "잡알리오(공개웹)"
   ],
   "warnings": [],
-  "fetchedAt": "2026-12-27T00:22:59.134Z"
+  "fetchedAt": "2026-12-31T00:26:28.270Z"
 }
